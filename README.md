@@ -16,5 +16,5 @@
 [link-workflow-build]: https://git.9dev.tech/9-Developers/Template/actions/workflows/build.yml
 [badge-workflow-security]: https://git.9dev.tech/9-Developers/Template/badges/workflows/security.yml/badge.svg?branch=main&event=push&label=Security&labelColor=1e1e2e&style=flat&logo=trivy&logoColor=white
 [link-workflow-security]: https://git.9dev.tech/9-Developers/Template/actions/workflows/security.yml
-[badge-releases]: https://git.9dev.tech/9-Developers/Template/badges/release.svg&color=cba6f7&labelColor=1e1e2e&style=flat&logo=codeberg&logoColor=white
+[badge-releases]: https://git.9dev.tech/9-Developers/Template/badges/release.svg?color=cba6f7&labelColor=1e1e2e&style=flat&logo=codeberg&logoColor=white
 [link-releases]: https://git.9dev.tech/9-Developers/Template/releases

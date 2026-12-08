@@ -8,7 +8,7 @@ on:
 jobs:
   validate:
     name: Validate release
-    runs-on: ci-node-24
+    runs-on: node-24/freebsd/amd64
     timeout-minutes: 5
     steps:
       - name: Check out repository
@@ -39,19 +39,15 @@ jobs:
   security:
     needs: validate
     uses: ./.forgejo/workflows/security.yml
-    secrets:
-      SOCKET_SECURITY_API_KEY: ${{ secrets.SOCKET_SECURITY_API_KEY }}
 
   release:
     name: Create release
     needs: validate
-    runs-on: node-24
+    runs-on: node-24/freebsd/amd64
     timeout-minutes: 5
     steps:
       - name: Install release prerequisites
-        run: |
-          apt-get -o APT::Cache-Start=67108864 update
-          apt-get -o APT::Cache-Start=67108864 install --no-install-recommends --yes jq
+        run: pkg install -y jq
 
       - name: Create release
         uses: https://code.forgejo.org/actions/forgejo-release@98265452477dafb3f0f27ba9c462c90b18cb44fd # v2.13.4
